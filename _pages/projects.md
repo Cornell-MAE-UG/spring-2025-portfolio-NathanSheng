@@ -4,16 +4,5 @@ title: <Nathan Sheng> - Portfolio
 permalink: /projects/
 ---
 
-<div class="gallery-container">
-<div class="project-gallery">
-    {% assign ordered_projects = site.projects | sort: "order" %}
-    {% for project in ordered_projects %}
-      <div class="gallery-item">
-        <a href="{{ project.url | relative_url }}">
-          <img src="{{ project.image | relative_url }}" alt="{{ project.title }}" />
-          <p>{{ project.title}}</p>
-        </a>
-      </div>
-    {% endfor %}
-</div>
-</div>
+{% assign top_level_projects = site.projects | where_exp: "project", "project.parent_project == nil" %}
+{% include project-gallery.html projects=top_level_projects %}

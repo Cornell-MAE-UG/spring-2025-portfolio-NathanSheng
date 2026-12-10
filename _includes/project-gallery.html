@@ -1,0 +1,18 @@
+<div class="gallery-container">
+  <div class="project-gallery">
+    {% assign ordered_projects = include.projects | sort: "order" %}
+    {% for project in ordered_projects %}
+      <div class="gallery-item">
+        <a href="{{ project.url | relative_url }}"{% unless project.image %} class="gallery-text-card"{% endunless %}>
+          {% if project.image %}
+            <img src="{{ project.image | relative_url }}" alt="" />
+          {% endif %}
+          <p>{{ project.title | escape }}</p>
+          {% unless project.image %}
+            {% if project.description %}<span>{{ project.description | escape }}</span>{% endif %}
+          {% endunless %}
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+</div>

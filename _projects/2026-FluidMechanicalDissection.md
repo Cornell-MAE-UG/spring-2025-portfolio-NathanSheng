@@ -1,10 +1,9 @@
 ---
 layout: project
 title: Fluid Mechanical Dissection
-order: 11
-description: for MAE 3230
-technologies: [NA]
-image: /assets/images/Kirby.jpg
+order: 3
+parent_project: /projects/mae-course-projects/
+description: MAE 3230
 ---
 
-This is for MAE3230
+Mechanical dissection project for MAE 3230.
