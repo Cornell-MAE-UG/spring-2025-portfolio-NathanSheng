@@ -4,7 +4,7 @@ title: Torque Wrench Design
 order: 2
 parent_project: /projects/mae-course-projects/
 description: MAE 3270
-image: /assets/images/torque-wrench.jpg
+image: /assets/images/torque-wrench.png
 show_project_image: false
 ---
 
